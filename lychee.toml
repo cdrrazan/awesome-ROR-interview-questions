@@ -1,0 +1,12 @@
+# lychee link checker config: https://lychee.cli.rs
+# Run locally with: lychee README.md
+
+# Many interview-prep sites (Medium, Indeed, Upwork) block automated requests
+# with 403 or rate-limit with 429. Those links work in a browser, so they
+# are accepted here instead of failing the check.
+accept = ["200..=299", "403", "429"]
+
+max_retries = 2
+timeout = 20
+cache = true
+max_cache_age = "1d"
