@@ -18,7 +18,7 @@ jobs:
     name: Markdown lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: DavidAnson/markdownlint-cli2-action@v19
         with:
           config: .markdownlint-cli2.yaml
@@ -30,7 +30,7 @@ jobs:
     # links in the job log without blocking unrelated pull requests.
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2
         with:
           args: --config lychee.toml --no-progress README.md
