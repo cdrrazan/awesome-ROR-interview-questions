@@ -1,0 +1,45 @@
+name: Broken link
+description: Report a link that is dead, paywalled or now points somewhere else
+title: "fix: broken link - "
+labels: ["broken link"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! If the link now serves malware, phishing or spam, please report it privately instead. See SECURITY.md.
+  - type: input
+    id: row
+    attributes:
+      label: Row number (S.N)
+      placeholder: "e.g. 6"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - Page not found (404) or site down
+        - Behind a paywall or sign-up wall now
+        - Redirects to unrelated content
+        - Details in the table are wrong (title, answers, date)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Replacement link (optional)
+      description: The page's new address, if it moved.
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Anything else that helps.
