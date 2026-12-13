@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Local tooling (markdownlint / lychee run via npx or CI)
+node_modules/
+.lycheecache
+
+# Personal Claude Code overrides
+CLAUDE.local.md

@@ -1,0 +1,21 @@
+# markdownlint-cli2 config: https://github.com/DavidAnson/markdownlint-cli2
+# Run locally with: npx markdownlint-cli2
+config:
+  default: true
+  # The resource table has long rows by design; wrapping them breaks the table.
+  MD013: false
+  # README uses inline HTML for the centered header and <details> blocks.
+  MD033: false
+  # CHANGELOG and templates repeat headings like "Added" under each version.
+  MD024:
+    siblings_only: true
+  # Pipe alignment in tables is cosmetic; enforcing it would force contributors
+  # to realign every row when adding one resource.
+  MD060: false
+
+globs:
+  - "**/*.md"
+
+ignores:
+  - "node_modules/**"
+  - ".github/PULL_REQUEST_TEMPLATE.md"

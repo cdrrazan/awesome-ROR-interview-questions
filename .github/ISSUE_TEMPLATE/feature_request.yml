@@ -1,0 +1,54 @@
+name: Resource suggestion
+description: Suggest a Ruby or Rails interview questions resource for the list
+title: "docs: add resource - "
+labels: ["new resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check CONTRIBUTING.md for what makes a good fit. You're also welcome to open a pull request with the row instead.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Page title
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Site or author
+    validations:
+      required: true
+  - type: dropdown
+    id: answers
+    attributes:
+      label: Has answers?
+      options:
+        - "Yes"
+        - Yes (in blog)
+        - Expand on click
+        - Can be viewed!
+        - No, questions only
+    validations:
+      required: true
+  - type: input
+    id: published
+    attributes:
+      label: Published or last updated
+      placeholder: "e.g. Mar 2025, or N/A"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: It's free to read, with no paywall in front of the questions
+          required: true
+        - label: It's not already in the list
+          required: true
